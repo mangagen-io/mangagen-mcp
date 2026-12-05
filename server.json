@@ -3,7 +3,7 @@
   "name": "io.mangagen/mangagen",
   "title": "MangaGen: script to manga, comics and anime video",
   "description": "Turn a script into manga and comic pages and voiced anime clips, with consistent characters.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://www.mangagen.io/guides/how-to-use-mangagen-mcp",
   "icons": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "repository": {
-    "url": "https://github.com/aryanluffy/mangagen-mcp",
+    "url": "https://github.com/mangagen-io/mangagen-mcp",
     "source": "github"
   }
 }
