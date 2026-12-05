@@ -3,8 +3,25 @@
   "name": "io.mangagen/mangagen",
   "title": "MangaGen: script to manga, comics and anime video",
   "description": "Turn a script into manga and comic pages and voiced anime clips, with consistent characters.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://www.mangagen.io/guides/how-to-use-mangagen-mcp",
-  "icons": [{ "src": "https://www.mangagen.io/images/icons/nezha512.webp", "mimeType": "image/webp", "sizes": ["512x512"] }],
-  "remotes": [{ "type": "streamable-http", "url": "https://api.mangagen.io/api/creator/mcp/" }]
+  "icons": [
+    {
+      "src": "https://www.mangagen.io/images/icons/nezha512.webp",
+      "mimeType": "image/webp",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mangagen.io/api/creator/mcp/"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/aryanluffy/mangagen-mcp",
+    "source": "github"
+  }
 }
