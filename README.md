@@ -1,5 +1,7 @@
 # MangaGen MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mangagen-io-mangagen-mcp-e07f5000/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mangagen-io-mangagen-mcp-e07f5000)
+
 Turn a script into manga and comic pages and voiced anime clips, with consistent characters across a whole chapter, from inside Claude, Cursor, VS Code or any MCP client.
 
 MangaGen's MCP server is hosted. There is nothing to install or run: add the URL below to your client and sign in.
